@@ -1,0 +1,6 @@
+{
+  "name": "AI Image Upscaler",
+  "description": "An application to upscale and enhance images using AI. Upload a low-resolution image to see it reimagined in high-resolution, side-by-side with the original.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
